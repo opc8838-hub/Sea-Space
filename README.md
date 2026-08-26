@@ -4,6 +4,10 @@ Sea Space 是面向出海创始人和品牌团队的内容增长 SaaS Demo。它
 
 这个目录是从 GoodJob 项目中抽离出的独立便携版本，不依赖 GoodJob 后台即可运行。
 
+## 在线预览
+
+https://opc8838-hub.github.io/Sea-Space/
+
 ## 最快打开方式
 
 直接双击：
